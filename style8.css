@@ -1,0 +1,74 @@
+/* --- Banner --- */
+.banner {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                      url('https://media.istockphoto.com/id/2149112736/th/%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B8%96%E0%B9%88%E0%B8%B2%E0%B8%A2/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%93-%E0%B8%95%E0%B8%AD%E0%B8%99%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%AD%E0%B8%B2%E0%B8%97%E0%B8%B4%E0%B8%95%E0%B8%A2%E0%B9%8C%E0%B8%95%E0%B8%81-%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%AF%E0%B9%83%E0%B8%99%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B9%84%E0%B8%97%E0%B8%A2.jpg?s=612x612&w=0&k=20&c=py-uF22mYQuX4XR9j2KgbeTxXoUBNpH_SFVxgeY8H-A=');
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+}
+
+/* --- Card & Image Styling (อ้างอิงภาพ image_1fcc7b.jpg) --- */
+.card-img-container {
+    width: 100%;
+    aspect-ratio: 4/5; /* ปรับสัดส่วนรูปภาพให้เป็นแนวตั้งสวยงาม */
+    overflow: hidden;
+}
+
+.card-img-top {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* บังคับรูปให้เต็มพื้นที่โดยไม่เบี้ยว */
+    transition: 0.3s;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.05); /* เอฟเฟกต์เมื่อเอาเมาส์ชี้รูป */
+}
+
+/* --- Footer (อ้างอิงภาพ image_1efe48.png) --- */
+footer {
+    background-color: #1a2854; /* สีเทาเข้มเกือบดำ */
+    color: #ffffff;
+    padding: 60px 0 20px;
+}
+
+footer h5 {
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+footer p {
+    color: #adb5bd;
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+footer a {
+    color: #0d6efd; /* สีลิงก์ตามภาพ */
+    text-decoration: none;
+    transition: 0.3s;
+    font-size: 0.9rem;
+}
+
+footer a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.social-links a {
+    transition: transform 0.3s;
+    display: inline-block;
+}
+
+.social-links a:hover {
+    transform: scale(1.2);
+}
+
+footer hr {
+    opacity: 0.1;
+}

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab8 - NUttita</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style8.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-sm navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a href="#" class="navbar-brand">Nuttita</a>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar1">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div id="navbar1" class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a href="#" class="nav-link">หน้าแรก</a></li>
+                    <li class="nav-item"><a href="#services" class="nav-link">บริการ</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link">เกี่ยวกับเรา</a></li>
+                    <li class="nav-item">
+                        <a class="nav-link" data-bs-toggle="modal" data-bs-target="#contactModal" style="cursor: pointer;">ติดต่อเรา</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="banner">
+        <div class="text-center text-white">
+            <h1>ยินดีต้อนรับสู่ ICT12267</h1>
+            <p class="fs-4">เว็บไซต์เรียนรู้เทคโนโลยีและนวัตกรรม</p>
+            <a href="#services" class="btn btn-light btn-lg mt-3">เริ่มต้นใช้งาน</a>
+        </div>
+    </header>
+
+    <section id="services" class="container my-5">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">บริการของเรา</h2>
+            <p class="text-muted">เลือกบริการที่เหมาะกับคุณจากทีมงานมืออาชีพ</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <div class="card-img-container">
+                        <img src="https://cdn.pixabay.com/photo/2025/10/05/07/11/candles-9874140_960_720.jpg" class="card-img-top" alt="Tour Guide">
+                    </div>
+                    <div class="card-body text-center d-flex flex-column">
+                        <h5 class="card-title fw-bold">ไกด์นำเที่ยว (Tour Guide)</h5>
+                        <p class="card-text text-muted">บริการนำเที่ยวในสถานที่ท่องเที่ยวชื่อดัง พร้อมคำแนะนำจากผู้เชี่ยวชาญท้องถิ่น</p>
+                        <button class="btn btn-primary mt-auto" data-bs-toggle="modal" data-bs-target="#modal1">ดูเพิ่มเติม</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <div class="card-img-container">
+                        <img src="https://cdn.pixabay.com/photo/2022/04/21/06/44/louvre-7146800_1280.jpg" class="card-img-top" alt="Photography">
+                    </div>
+                    <div class="card-body text-center d-flex flex-column">
+                        <h5 class="card-title fw-bold">รับถ่ายภาพ (Photography Services)</h5>
+                        <p class="card-text text-muted">ช่างภาพมืออาชีพ พร้อมเก็บภาพความทรงจำที่สวยงามและมีคุณภาพ</p>
+                        <button class="btn btn-primary mt-auto" data-bs-toggle="modal" data-bs-target="#modal2">ดูเพิ่มเติม</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <div class="card-img-container">
+                        <img src="https://images.unsplash.com/photo-1496317899792-9d7dbcd928a1?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Photo Editing">
+                    </div>
+                    <div class="card-body text-center d-flex flex-column">
+                        <h5 class="card-title fw-bold">ตกแต่งรูปภาพ (Photo Editing)</h5>
+                        <p class="card-text text-muted">ปรับแต่งและรีทัชรูปภาพให้สวยงามโดยผู้เชี่ยวชาญด้านกราฟิก</p>
+                        <button class="btn btn-primary mt-auto" data-bs-toggle="modal" data-bs-target="#modal3">ดูเพิ่มเติม</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal fade" id="modal1" tabindex="-1"><div class="modal-dialog modal-dialog-centered"><div class="modal-content"><div class="modal-header border-0"><h5 class="modal-title fw-bold">รายละเอียด: ไกด์นำเที่ยว</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.</div><div class="modal-footer border-0"><button class="btn btn-secondary" data-bs-dismiss="modal">ปิด</button></div></div></div></div>
+    <div class="modal fade" id="modal2" tabindex="-1"><div class="modal-dialog modal-dialog-centered"><div class="modal-content"><div class="modal-header border-0"><h5 class="modal-title fw-bold">รายละเอียด: รับถ่ายภาพ</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.</div><div class="modal-footer border-0"><button class="btn btn-secondary" data-bs-dismiss="modal">ปิด</button></div></div></div></div>
+    <div class="modal fade" id="modal3" tabindex="-1"><div class="modal-dialog modal-dialog-centered"><div class="modal-content"><div class="modal-header border-0"><h5 class="modal-title fw-bold">รายละเอียด: ตกแต่งรูปภาพ</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.</div><div class="modal-footer border-0"><button class="btn btn-secondary" data-bs-dismiss="modal">ปิด</button></div></div></div></div>
+
+    <div class="modal fade" id="contactModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-dark text-white">
+                    <h5 class="modal-title">ติดต่อเรา</h5>
+                    <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3"><label class="form-label">อีเมล</label><input type="email" class="form-control" placeholder="example@email.com"></div>
+                        <div class="mb-3"><label class="form-label">หัวข้อ</label><input type="text" class="form-control" placeholder="หัวข้อที่คุณสนใจ"></div>
+                        <div class="mb-3"><label class="form-label">รายละเอียด</label><textarea class="form-control" rows="4"></textarea></div>
+                        <div class="text-end">
+                            <button type="button" class="btn btn-danger" data-bs-dismiss="modal">ยกเลิก</button>
+                            <button type="submit" class="btn btn-success">ส่งข้อมูล</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="row text-center text-md-start">
+                <div class="col-md-4 mb-4">
+                    <h5 class="mb-3">ข้อมูลติดต่อ</h5>
+                    <p><i class="fas fa-map-marker-alt text-danger me-2"></i> 666 Maxxi Condo Paholyothin 34</p>
+                    <p><i class="fas fa-phone-alt text-danger me-2"></i> โทร: 097-1582151</p>
+                    <p><i class="fas fa-envelope text-white me-2"></i> อีเมล: nuttita.p@spu.ac.th</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="mb-3">เมนูด่วน</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#services">บริการของเรา</a></li>
+                        <li><a href="#">เกี่ยวกับเรา</a></li>
+                        <li><a href="#" data-bs-toggle="modal" data-bs-target="#contactModal">ติดต่อเรา</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="mb-3">ติดตามเรา</h5>
+                    <div class="social-links fs-4">
+                        <a href="#" class="me-3 text-primary"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="me-3 text-danger"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-info"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-secondary">
+            <div class="text-center pt-2">
+                <p class="mb-0 small">© 2026 ICT12267. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
